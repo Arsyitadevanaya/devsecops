@@ -6,7 +6,8 @@
 | **NIM** | `3126640046` |
 | **Kelas** | `D4 RPL IT B` |
 
-**Lingkungan Lab:** WSL Ubuntu 26.04.1 LTS (`~/docker-lab/bab-8`), Docker Engine 29.9.3, Docker Compose v5.7.0
+**Lingkungan Lab:** WSL Ubuntu 26.04.1 LTS (`~/docker-lab/bab-8`), Docker Engine 29.9.3, Docker Compose v5.7.0  
+**Panduan Alur Interaktif:** [alur-praktikum-bab8.html](alur-praktikum-bab8.html) · [Live Preview](https://htmlpreview.github.io/?https://github.com/Arsyitadevanaya/devsecops/blob/main/Bab08/alur-praktikum-bab8.html)
 
 ---
 
