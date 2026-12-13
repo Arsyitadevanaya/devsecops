@@ -40,6 +40,7 @@ Repositori dokumentasi dan laporan praktikum mata kuliah **DevSecOps** — Polit
 | Folder | Deskripsi | Dokumen Ringkasan | Link Video |
 | :--- | :--- | :--- | :--- |
 | [`Link_Tugas_Youtube_Pkt_A/`](Link_Tugas_Youtube_Pkt_A/) | Demo Praktikum Paket A (Bab 6, Bab 7, & Studi Kasus PMB — Soal 1, 5, 13, 21) | [link.md](Link_Tugas_Youtube_Pkt_A/link.md) | [YouTube](https://youtu.be/fSOj45yAlYU) |
+| [`Link_Youtube_Axon_Kel7/`](Link_Youtube_Axon_Kel7/) | Presentasi & Live Demo: Axon Sales Dashboard (Kelompok 7) | [link.md](Link_Youtube_Axon_Kel7/link.md) | [YouTube](https://youtu.be/Vvt3A7JyAE4) |
 
 ---
 
